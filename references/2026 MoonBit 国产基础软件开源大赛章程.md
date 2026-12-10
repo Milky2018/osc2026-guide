@@ -243,13 +243,7 @@ MoonBit 作为面向 AI 时代的新一代编程语言和开发者工具链，�
 
 高校合作请联系：MoonBit小助手：13923429458(微信同号）
 
-欢迎参赛选手进入赛事群，群内会有对应工作人员解答赛事问题
-
-
-
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MjQxZmUzMWUyZGViYmM5YTc4Yzc2MDY5OGU3N2EzZTBfNmJlMmI2MzkzODYxYzNlZGNlYmVhYmRlZjBhYjRkYzBfSUQ6NzYzODg0MjU4MzkzODYzMjY2MV8xNzgwOTkyMDM3OjE3ODEwNzg0MzdfVjM)
-
-
+请到[赛事官方活动页](https://www.gitlink.org.cn/competitions/track1_2026MoonBit)查看入群方式。参赛问题可以在群内咨询工作人员。
 
 ---
 
