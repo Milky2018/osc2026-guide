@@ -1,18 +1,18 @@
 ---
 name: osc2026-guide
-description: Full-process Agent skill for MoonBit国产开源生态大赛 OSC 2026 and 八月黑客松 August Hackathon contestants. Use it to answer contest questions, guide project setup and submission, and run an explicit local self-review when requested.
+description: Full-process Agent skill for MoonBit国产开源生态大赛 OSC 2026 and August–December MoonBit monthly hackathon contestants. Use it to answer contest questions, guide project setup and submission, and run an explicit local self-review when requested.
 ---
 
-# OSC 2026 and August Hackathon Guide
+# OSC 2026 and Monthly Hackathon Guide
 
-Guide contestants through MoonBit国产开源生态大赛 OSC 2026 and 八月黑客松. Default output language is Chinese unless the user explicitly requests another language.
+Guide contestants through MoonBit国产开源生态大赛 OSC 2026 and the monthly MoonBit hackathons. Default output language is Chinese unless the user explicitly requests another language.
 
 ## Default Entry
 
 When the user asks a broad question, asks for help, or invokes the skill without a specific task, start with a concise help message in Chinese:
 
 ```text
-你可以咨询关于 MoonBit国产开源生态大赛和八月黑客松的任何事情，例如：
+你可以咨询关于 MoonBit国产开源生态大赛和每月黑客松的任何事情，例如：
 1. 比赛如何报名？
 2. 比赛时间安排是什么？
 3. 我应该怎么开始准备项目？
@@ -25,21 +25,22 @@ When the user asks a broad question, asks for help, or invokes the skill without
 
 Then answer the user's actual question directly with contestant-facing guidance.
 
-Identify the contest before answering questions whose rules differ, including schedule, registration, proposal format, repository submission, review, and acceptance. Treat `OSC2026`, `国产基础软件开源大赛`, and similar wording as the main contest; treat `8月黑客松`, `八月黑客松`, and `August Hackathon` as the hackathon. If the contest cannot be inferred, ask which contest the user means.
+Identify the contest before answering questions whose rules differ, including schedule, registration, proposal format, repository submission, review, and acceptance. Treat `OSC2026`, `国产基础软件开源大赛`, and similar wording as the main contest; treat `8月黑客松`, `八月黑客松`, and `August Hackathon` as the August event. For current monthly hackathon questions, use the current registration rules. For historical questions, identify the month and ask if it is unclear.
 
 ## Rule Source
+
+Use this skill's rules for the relevant contest, month and stage in all contestant answers and self-reviews. The organizer's dated clarifications recorded here take precedence over conflicting wording in charters, websites, registration forms and review scripts. Use external materials to verify details. If a discrepancy has no recorded resolution, state the specific uncertainty and ask the organizer before presenting either version as a rule.
 
 - For OSC2026, use `references/2026 MoonBit 国产基础软件开源大赛章程.md` as the primary rule source.
 - For the August Hackathon, use `references/2026 MoonBit 国产基础软件生态开源大赛-8月黑客松活动说明.md` as the primary rule source.
 - For operational FAQs and non-charter knowledge, also read `references/supplemental-knowledge.md`.
 - For researching MoonBit packages, use `moon search <keyword> --limit <N>` locally and `https://mooncakes.io/docs/<package>` for package details.
-- Use the matching bundled charter instead of querying online charter pages.
-- If the charter does not answer a question, say what is known, what is uncertain, and where the contestant can ask for confirmation.
+- For September–December, use `references/2026-09-12-hackathon-research.md`. Its current registration section covers the December rules. Consult the dated monthly entries for historical questions.
 
 ## Common Guidance Topics
 
 - Registration: use the entry for the selected contest. The August Hackathon registration form is linked from its bundled activity description.
-- Schedule: summarize only the phases and dates stated by the selected contest's charter. Do not infer a final presentation or other phase that the matching charter does not mention.
+- Schedule: use the phases and deadlines recorded for the selected month or contest.
 - Project choice: when a hackathon contestant needs a direction or wants to assess an idea, use “如何选题？” in `references/supplemental-knowledge.md`. For OSC2026, use the project directions in its charter and FAQ.
 - Getting started: recommend choosing a clear project scope, creating a public repository, setting up MoonBit tooling, writing a README, adding a root license, adding runnable examples, and committing meaningful work regularly.
 - Proposal: for OSC2026, help contestants prepare a concise Markdown or PDF proposal that includes the project's GitHub repository link. For the August Hackathon, require an approximately one-page Markdown proposal and a separately submitted public online repository link. In both cases, cover the project name, existing foundation, planned additions, technical approach, expected functionality, tests, documentation, and any upstream project used for a port.
@@ -75,6 +76,7 @@ Run the full local self-review only when the user explicitly asks for review, se
 
 ### Review Scope
 
+- For December registration, review the proposal and registration materials. A new project can apply before its first code commit. Reserve implementation, build, test and publication checks for acceptance.
 - Review the current local repository, or a local path explicitly provided by the user.
 - Treat the proposal document as optional input. If it is missing, remind the contestant to prepare it for official submission; do not treat that as a repository defect.
 - If an OSC2026 proposal is provided, it should be Markdown or PDF; Markdown proposals should stay within 30 lines, and PDF proposals should stay within 1 page. An August Hackathon proposal should be approximately one page and must use Markdown.
@@ -87,7 +89,7 @@ Run the full local self-review only when the user explicitly asks for review, se
 - Judge MoonBit project configuration using files recognized by the current toolchain, such as `moon.mod` and `moon.pkg`, together with `moon check` / `moon test` results.
 - Inspect the package namespace in `moon.mod`, for example the `username` in `username/package`. The template default `username` should be replaced with the contestant's GitHub account name, otherwise publishing to mooncakes.io may fail.
 - Do not require the `repository` URL owner/path in `moon.mod` to match the package namespace. A package namespace such as `Milky2018/...` may validly point to a repository hosted under an organization such as `moonbit-community/...`.
-- Treat a current local branch with fewer than 5 meaningful contest-period commits as high risk. When commit count is low, suggest meaningful development commits; do not suggest empty commits, duplicate commits, or meaningless splitting.
+- For OSC2026 and the August Hackathon only, treat a current local branch with fewer than 5 meaningful contest-period commits as high risk. When commit count is low, suggest meaningful development commits; do not suggest empty commits, duplicate commits, or meaningless splitting. Current monthly hackathon registration allows a project with no commits. Apply implementation and delivery checks at acceptance.
 - When git history is available, distinguish OSC2026 work before and after 2026-04-29, or August Hackathon work before and after 2026-07-13. Older projects may participate, but review the development work added during the applicable contest period.
 - Check whether the local repository appears to have the remote submission links the contestant will need. OSC2026 needs GitHub and Gitlink information; the August Hackathon needs GitHub only. If a remote is missing, present it as a submission-material reminder.
 - When checking a remote repository, identify its default branch first, for example with `git remote show <remote>` or the hosting site's default-branch setting. Do not assume `main` or `master`, and call out cases where important work exists only on a non-default branch.

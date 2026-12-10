@@ -1,6 +1,6 @@
 interface:
-  display_name: "OSC 2026 and August Hackathon Guide"
-  short_description: "MoonBit OSC 2026 与八月黑客松参赛指南"
-  default_prompt: "使用 $osc2026-guide 介绍一下 MoonBit国产开源生态大赛或八月黑客松，我可以咨询哪些问题？"
+  display_name: "OSC 2026 and Monthly Hackathon Guide"
+  short_description: "MoonBit OSC 2026 与月度黑客松参赛指南"
+  default_prompt: "使用 $osc2026-guide 介绍一下 MoonBit国产开源生态大赛或月度黑客松，我可以咨询哪些问题？"
 policy:
   allow_implicit_invocation: true
