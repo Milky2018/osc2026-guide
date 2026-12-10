@@ -6,7 +6,7 @@
 
 仅限个人报名，每人每月最多申报 3 个项目。九月至十二月各期的报名与项目验收均截至当月最后一天北京时间 23:59。
 
-新项目可以在尚无代码提交时申报。选手可在申报前用报名时填写的 GitHub 账号注册并登录 MoonBit365。用于开发的 300 元 MoonBit365 Token 在初审通过后 24 小时之内发放。这样选手无需为了满足初审条件而先自费购买 Token。正式验收时再核对实际交付的代码、测试和示例。[十二月报名表](https://bxup9uklfcb.feishu.cn/share/base/form/shrcnWUMlgpbwHaXgzV7HmNhNhg) · [额度领取说明](https://github.com/moonbitlang/Hackathon2026/blob/9c6186132eaafc51035395f2e49b7ff2cbebe0b1/src/App.tsx#L764-L804)
+新项目可以在尚无代码提交时申报。领取价值 300 元的开发用 Token 时，请使用报名时填写的 GitHub 账号登录 MoonBit365。如果初审通过前已登录过，Token 会在初审通过后 24 小时内到账。如果初审通过时还没有登录过，Token 会在首次登录后 24 小时内到账。这样选手无需为了满足初审条件而先自费购买 Token。正式验收时再核对实际交付的代码、测试和示例。[十二月报名表](https://bxup9uklfcb.feishu.cn/share/base/form/shrcnWUMlgpbwHaXgzV7HmNhNhg) · [额度领取说明](https://github.com/moonbitlang/Hackathon2026/blob/9c6186132eaafc51035395f2e49b7ff2cbebe0b1/src/App.tsx#L764-L804)
 
 新项目在报名时选择是否参加季度评选。只有勾选「参加季度评选」并通过月度验收的项目，才会自动进入当季评选。已有项目维护另有季度报名入口，由主要贡献者个人报名，项目本身可以有其他贡献者。[十二月报名表](https://bxup9uklfcb.feishu.cn/share/base/form/shrcnWUMlgpbwHaXgzV7HmNhNhg)
 
@@ -26,7 +26,7 @@
 | 九月 | 报名、验收延至 9 月 30 日 23:59。选手可以申报新生态项目，也可以继续维护本人已有的项目、报名季度评选。150 元启动支持和 350 元完成支持面向新项目。月度组队从十月开放。 | [九月官网存档](https://github.com/moonbitlang/Hackathon2026/blob/efce40e26dc34e9abaeb4b81f83541abeadb9654/src/App.tsx#L143-L168)、[九月邀请函](https://career.cuhk.edu.cn/job/view/id/469721)、[延期及组队公告](https://bxup9uklfcb.feishu.cn/wiki/ZrOnwmk6FiSDi7kwm5ScOhp9nPe) |
 | 十月 | 报名、验收截至 10 月 31 日 23:59。沿用报名表，当月最多提交三次，未通过可修改。每队最多三人，奖金按人数均分。可以维护他人创建的项目，包括 MoonBit 官方项目，要能追溯选手本期的实质贡献。月度支持沿用 150 元和 350 元。 | [十月报名与组队](https://github.com/moonbitlang/Hackathon2026/blob/a879c208b261ca500f65707d42504d06572fa9b0/src/App.tsx#L84-L130)、[十月日期和奖励](https://github.com/moonbitlang/Hackathon2026/blob/a879c208b261ca500f65707d42504d06572fa9b0/src/App.tsx#L153-L181) |
 | 十一月 | 当月官网列出最多三人组队。报名时间按通过审核前最后一次有效提交或修改计算。报名、验收截至 11 月 30 日 23:59。月度新项目仍为 150 元启动支持、350 元完成支持。11 月 18 日和 28 日举行的是 **8–10 月** 季度评选。 | [十一月官网存档](https://github.com/moonbitlang/Hackathon2026/blob/9d9c17a92d0b7e285f7ebb61df68f5c1849d732f/src/App.tsx#L84-L143)、[十一月重要事项](https://github.com/moonbitlang/Hackathon2026/blob/9d9c17a92d0b7e285f7ebb61df68f5c1849d732f/src/App.tsx#L221-L229) |
-| 十二月 | 启动支持为价值 300 元的 MoonBit365 Token，初审通过后 24 小时之内发放。选手需用填报的 GitHub 账号注册并登录 MoonBit365。新项目完成并通过验收另有 500 元现金。本期个人参赛，报名、验收截至 12 月 31 日 23:59。 | [十二月报名与奖励](https://github.com/moonbitlang/Hackathon2026/blob/9c6186132eaafc51035395f2e49b7ff2cbebe0b1/src/App.tsx#L93-L187)、[领取方式](https://github.com/moonbitlang/Hackathon2026/blob/9c6186132eaafc51035395f2e49b7ff2cbebe0b1/src/App.tsx#L764-L804)、[截止日期说明](https://github.com/moonbitlang/Hackathon2026/blob/9c6186132eaafc51035395f2e49b7ff2cbebe0b1/src/App.tsx#L222-L234) |
+| 十二月 | 启动支持为价值 300 元的 MoonBit365 Token，初审通过前已用报名的 GitHub 账号登录过 MoonBit365 的，初审通过后 24 小时内到账；之后才首次登录的，从首次登录起 24 小时内到账。新项目完成并通过验收另有 500 元现金。本期个人参赛，报名、验收截至 12 月 31 日 23:59。 | [十二月报名与奖励](https://github.com/moonbitlang/Hackathon2026/blob/9c6186132eaafc51035395f2e49b7ff2cbebe0b1/src/App.tsx#L93-L187)、[领取方式](https://github.com/moonbitlang/Hackathon2026/blob/9c6186132eaafc51035395f2e49b7ff2cbebe0b1/src/App.tsx#L764-L804)、[截止日期说明](https://github.com/moonbitlang/Hackathon2026/blob/9c6186132eaafc51035395f2e49b7ff2cbebe0b1/src/App.tsx#L222-L234) |
 
 ## 对选题和申报的影响
 
