@@ -2,6 +2,8 @@
 
 面向 MoonBit国产开源生态大赛 OSC 2026 和月度黑客松选手的全流程 Agent skill。
 
+还没定题，或想判断一个想法是否值得做，可以从[MoonBit 黑客松选题指南](references/project-selection.md)开始。
+
 九月至十二月的报名截止时间、项目数、启动支持和季度评选规则见[月度黑客松参赛说明](references/2026-09-12-hackathon-research.md)。
 
 ## 安装
