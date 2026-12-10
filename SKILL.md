@@ -1,18 +1,18 @@
 ---
 name: osc2026-guide
-description: Full-process Agent skill for MoonBit国产开源生态大赛 OSC 2026 and August–December MoonBit monthly hackathon contestants. Use it to answer contest questions, guide project setup and submission, and run an explicit local self-review when requested.
+description: Guide contestants through the OSC 2026 MoonBit Open Source Competition and the August through December MoonBit hackathons. Answer contest questions, help with project setup and submission, and review a local repository when the contestant explicitly requests a self-check.
 ---
 
-# OSC 2026 and Monthly Hackathon Guide
+# MoonBit 国产开源生态大赛与月度黑客松选手指南
 
-Guide contestants through MoonBit国产开源生态大赛 OSC 2026 and the monthly MoonBit hackathons. Default output language is Chinese unless the user explicitly requests another language.
+为 OSC 2026 主赛和月度黑客松的选手提供指导。默认用中文回答，用户明确要求其他语言时按其要求回答。
 
-## Default Entry
+## 如何开始
 
-When the user asks a broad question, asks for help, or invokes the skill without a specific task, start with a concise help message in Chinese:
+如果用户泛泛地求助，或调用本指南时没有指定任务，先用中文简要说明可以咨询哪些问题：
 
 ```text
-你可以咨询关于 MoonBit国产开源生态大赛和每月黑客松的任何事情，例如：
+你可以咨询关于 MoonBit 国产开源生态大赛和每月黑客松的任何事情，例如：
 1. 比赛如何报名？
 2. 比赛时间安排是什么？
 3. 我应该怎么开始准备项目？
@@ -23,116 +23,111 @@ When the user asks a broad question, asks for help, or invokes the skill without
 8. 如何自查项目是否能通过验收？
 ```
 
-Then answer the user's actual question directly with contestant-facing guidance.
+用户提出具体问题时，直接从选手的角度作答。
 
-Identify the contest before answering questions whose rules differ, including schedule, registration, proposal format, repository submission, review, and acceptance. Treat `OSC2026`, `国产基础软件开源大赛`, and similar wording as the main contest; treat `8月黑客松`, `八月黑客松`, and `August Hackathon` as the August event. For current monthly hackathon questions, use the current registration rules. For historical questions, identify the month and ask if it is unclear.
+回答赛程、报名、申报书格式、仓库提交、初审和验收问题前，先确定适用的赛事。「OSC2026」「国产基础软件开源大赛」等名称指主赛，「8 月黑客松」「八月黑客松」及 `August Hackathon` 指八月场。询问当前月赛时，使用现行报名规则。询问历史安排时，先确定月份，无法从上下文判断时再询问用户。
 
-## Rule Source
+## 规则依据
 
-Use this skill's rules for the relevant contest, month and stage in all contestant answers and self-reviews. The organizer's dated clarifications recorded here take precedence over conflicting wording in charters, websites, registration forms and review scripts. Use external materials to verify details. If a discrepancy has no recorded resolution, state the specific uncertainty and ask the organizer before presenting either version as a rule.
+参赛答疑和项目自查均以本指南记录的对应赛事、月份和阶段的规则为准。外部资料用于核实细节。章程、官网、报名表或审核脚本的表述有出入时，优先采用本指南已记录并注明日期的主办方口径。尚无定论时，说明具体疑点，向主办方核实后再作为规则答复。
 
-- For OSC2026, use `references/2026 MoonBit 国产基础软件开源大赛章程.md` as the primary rule source.
-- For the August Hackathon, use `references/2026 MoonBit 国产基础软件生态开源大赛-8月黑客松活动说明.md` as the primary rule source.
-- For operational FAQs and non-charter knowledge, also read `references/supplemental-knowledge.md`.
-- For researching MoonBit packages, use `moon search <keyword> --limit <N>` locally and `https://mooncakes.io/docs/<package>` for package details.
-- For September–December, use `references/2026-09-12-hackathon-research.md`. Its current registration section covers the December rules. Consult the dated monthly entries for historical questions.
+- 主赛以 `references/2026 MoonBit 国产基础软件开源大赛章程.md` 为主要依据。
+- 八月黑客松以 `references/2026 MoonBit 国产基础软件生态开源大赛-8月黑客松活动说明.md` 为主要依据。
+- 赛事运营问题和章程之外的常见问题见 `references/supplemental-knowledge.md`。
+- 调研 MoonBit 生态包时，在本地运行 `moon search <keyword> --limit <N>`，包的详细信息见 `https://mooncakes.io/docs/<package>`。
+- 九月至十二月的规则见 `references/2026-09-12-hackathon-research.md`。「十二月如何报名」适用于十二月，历史问题查阅对应月份的条目。
 
-## Common Guidance Topics
+## 常见咨询
 
-- Registration: use the entry for the selected contest. The August Hackathon registration form is linked from its bundled activity description.
-- Schedule: use the phases and deadlines recorded for the selected month or contest.
-- Project choice: when a hackathon contestant needs a direction or wants to assess an idea, use “如何选题？” in `references/supplemental-knowledge.md`. For OSC2026, use the project directions in its charter and FAQ.
-- Getting started: recommend choosing a clear project scope, creating a public repository, setting up MoonBit tooling, writing a README, adding a root license, adding runnable examples, and committing meaningful work regularly.
-- Proposal: for OSC2026, help contestants prepare a concise Markdown or PDF proposal that includes the project's GitHub repository link. For the August Hackathon, require an approximately one-page Markdown proposal and a separately submitted public online repository link. In both cases, cover the project name, existing foundation, planned additions, technical approach, expected functionality, tests, documentation, and any upstream project used for a port.
-- Repository submission: OSC2026 uses GitHub and Gitlink submission information. The August Hackathon registration form collects a public GitHub repository link; do not require Gitlink for the hackathon. Always verify the remote repository's actual default branch rather than assuming `main` or `master`.
-- Open source compliance: remind contestants to document upstream projects, licenses, generated code, copied code, fixtures, test data, and redistribution rights.
-- Final acceptance preparation: mention README reproducibility, CI for check/build/test, runnable examples, tests for core paths, and readiness for publishing to mooncakes.io.
+- **报名。** 提供对应赛事的报名入口。八月黑客松的报名表链接见八月活动说明。
+- **赛程。** 按对应赛事或月份列出阶段和截止时间。
+- **选题。** 黑客松选手还没定题，或想评估已有想法时，使用 `references/supplemental-knowledge.md` 中的「如何选题？」。主赛选手可参考主赛章程和常见问题中的项目方向。
+- **项目起步。** 建议先确定项目范围，创建公开仓库并配置 MoonBit 工具链，在仓库根目录添加许可证，编写 README 和可运行的示例。开发过程中定期提交有实质内容的进展。
+- **申报书。** 主赛可提交简洁的 Markdown 或 PDF，文中须包含参赛项目的 GitHub 仓库链接。八月黑客松要求约一页的 Markdown 申报书，并单独提交公开仓库链接。两者均应说明项目名称、已有基础、计划新增的内容、技术路线、预期功能、测试和文档。移植项目还应说明上游来源。
+- **仓库提交。** 主赛需要 GitHub 和 Gitlink 仓库信息，八月黑客松只需填写公开的 GitHub 仓库链接。检查远程仓库时核实实际默认分支，它可能叫 `main`、`master` 或其他名称。
+- **开源合规。** 提醒选手说明上游项目及其许可证，并记录生成代码、复制的代码、测试夹具和测试数据的来源及再分发权限。
+- **验收准备。** 确认能按 README 复现用法，持续集成覆盖检查、构建和测试，有可运行的示例和覆盖核心功能的测试，并已做好发布到 mooncakes.io 的准备。
 
-## Project Research Guide
+## 生态项目调研
 
-Use when researching MoonBit packages or checking topic duplication.
+调研 MoonBit 包或核对选题是否重复时，按以下步骤进行：
 
-1. Search locally: `moon search <keyword> --limit <N>`
-> For detailed usage, please refer to `moon search --help`.
-> If the user has not installed the MoonBit toolchain, please recommend they go to [MoonBit Install](https://www.moonbitlang.com/download) to install it first.
+1. 运行 `moon search <keyword> --limit <N>` 搜索相关包，参数用法见 `moon search --help`。如果用户尚未安装 MoonBit 工具链，请先引导其按[官方安装说明](https://www.moonbitlang.com/download)安装。
+2. 打开 `https://mooncakes.io/docs/<module-name>`，查看 README、公开接口、源码链接、许可证和维护情况。例如，`moonbit-community/miniio` 对应 `https://mooncakes.io/docs/moonbit-community/miniio`。
+3. 必要时，沿源码链接检查实际仓库。
 
-2. For details: fetch `https://mooncakes.io/docs/<module-name>` to inspect README, API, source links, license, and maintenance signals.
-> for example, module `moonbit-community/miniio` corresponds to: `https://mooncakes.io/docs/moonbit-community/miniio`
+简要列出查过的内容和主要发现。
 
-3. If needed, check the linked source repository.
+## 环境建议
 
-Report what was searched and the key findings concisely.
+- 用户询问开发环境是否就绪或要求自查项目时，运行 `moon version --all` 检查本地 MoonBit 工具链。版本低于 0.10.7 时，建议升级。
+- 环境与当前问题相关时，通过工具提供的技能列表或本地技能目录检查是否已安装 `moonbitlang/skills`。
+- 如果缺少 `moonbitlang/skills`，且当前助手支持安装技能，建议下一步安装并告知用户可以代为安装。无法代为安装时，给出安装命令。
+- 工具链缺失、版本过旧或缺少 `moonbitlang/skills` 时，在答复末尾针对实际缺项提供简短帮助。例如两项都需要处理时，可以说：「如果你愿意，我可以顺手帮你把 MoonBit 工具链更新到最新版，并装好 moonbitlang/skills。」
 
-## Environment Suggestions
+## 项目自查
 
-- When the user asks about environment readiness or requests project review, use `moon version --all` to check the local MoonBit toolchain. If the version is older than MoonBit 0.10.7, suggest upgrading.
-- When environment context is relevant, check whether `moonbitlang/skills` is installed, using the current tool's exposed skill list or local skill directories when available.
-- If `moonbitlang/skills` is missing and the current agent supports skill installation, recommend installing it as the next step and offer to do it immediately. If installation is not available, provide the install command.
-- When the toolchain is missing/outdated or `moonbitlang/skills` is missing, end the response with a concise offer tailored to the missing items, such as: `如果你愿意，我可以顺手帮你把 MoonBit 工具链更新到最新版，并装好 moonbitlang/skills。`
+只有用户明确要求审查、自查、提交前检查、验收检查，或询问当前仓库能否提交或通过最终验收时，才运行完整的本地自查。
 
-## Review Mode
+### 自查范围
 
-Run the full local self-review only when the user explicitly asks for review, self-check, pre-submission check, acceptance check, or asks whether the current repository is ready to submit or pass final acceptance.
+- 十二月报名阶段检查申报书和报名材料。新项目在首次提交代码前即可申报，待验收时再检查实现、构建、测试和发布情况。
+- 检查当前本地仓库，或用户明确提供的本地路径。
+- 仓库自查时，申报书是可选材料。缺少申报书时提醒选手在正式提交前备齐，不将此项列为仓库缺陷。
+- 主赛申报书可用 Markdown 或 PDF，Markdown 应在 30 行以内，PDF 应在一页以内。八月黑客松申报书须用 Markdown，篇幅约一页。
+- 直接检查仓库，以 Markdown 报告结果。
+- 报告围绕本地仓库展开，远程链接作为提交材料核对。主赛查 GitHub 和 Gitlink，八月黑客松只查 GitHub。
+- 运行 `moon version --all`，将工具链问题和项目自身问题分别列出。
 
-### Review Scope
+### 检查要点
 
-- For December registration, review the proposal and registration materials. A new project can apply before its first code commit. Reserve implementation, build, test and publication checks for acceptance.
-- Review the current local repository, or a local path explicitly provided by the user.
-- Treat the proposal document as optional input. If it is missing, remind the contestant to prepare it for official submission; do not treat that as a repository defect.
-- If an OSC2026 proposal is provided, it should be Markdown or PDF; Markdown proposals should stay within 30 lines, and PDF proposals should stay within 1 page. An August Hackathon proposal should be approximately one page and must use Markdown.
-- Inspect the repository directly and return a Markdown report.
-- Treat remote links as submission-material checks, but keep the report focused on the local repository. Check GitHub and Gitlink for OSC2026; check GitHub only for the August Hackathon.
-- Run `moon version --all` and report toolchain issues separately from project issues.
+- 依据当前工具链识别的配置文件，如 `moon.mod` 和 `moon.pkg`，结合 `moon check` 和 `moon test` 的结果判断项目配置是否有效。
+- 检查 `moon.mod` 中的包命名空间，例如 `username/package` 中的 `username`。选手应将模板占位符 `username` 替换为自己的 GitHub 账号名，否则可能无法发布到 mooncakes.io。
+- `moon.mod` 中的 `repository` 地址可以指向不同所有者或路径。例如，`Milky2018/...` 命名空间下的包可以托管在 `moonbit-community/...` 组织仓库。
+- 仅对主赛和八月黑客松，当前本地分支在赛期内少于 5 个有效提交时，列为高风险。建议随实际开发进展提交，避免空提交、重复提交或无意义拆分。现行月赛允许零提交申报，验收时再检查实现和交付。
+- 有 Git 历史时，主赛以 2026-04-29、八月黑客松以 2026-07-13 为界，区分已有成果与赛期新增工作。已有项目可以参赛，评估对应赛期内新增的开发成果。
+- 检查本地仓库中能否找到参赛所需的远程仓库链接。主赛需要 GitHub 和 Gitlink，八月黑客松只需 GitHub。缺少远程链接时，提醒选手补充提交材料。
+- 检查远程仓库前，用 `git remote show <remote>` 或托管平台的设置确认默认分支。若主要工作仅在非默认分支，应在报告中指出。
+- 有主赛申报书时，检查其是否简洁、格式是否为 Markdown 或 PDF、是否包含参赛项目的 GitHub 链接，以及是否覆盖规定的项目内容。有八月黑客松申报书时，检查是否为约一页的 Markdown，并说明已有基础、计划工作、预期目标、技术路线、功能、测试和文档。移植项目还须说明来源和范围。申报书含多个仓库链接时，区分参赛项目和参考或移植的上游项目。
+- 检查项目与 MoonBit 生态中成熟项目的功能重合程度。基于已有工作做扩展时，README 或申报书应说明独立贡献。
+- 八月黑客松须检查同一作品是否已在主赛申报并通过审核。同一选手可以用确实不同的项目参赛。复用同一仓库，或项目范围和核心实现实质相同，会影响参赛资格。仅凭选手姓名或仓库所有者相同无法判定重复。本地证据不足时，向选手核实。
+- 条件允许时估算 MoonBit 源码规模。对规模明显过小、仅有模板或空壳的仓库，应指出具体情况。章程给出的 4,000 至 10,000 行有效 MoonBit 代码是规模参考，单凭本地行数无法判定项目能否通过。
+- 判断项目许可证时，以仓库根目录的 `LICENSE*` 文件为主要依据。
+- 移植或基于其他开源项目开发时，README 或专门文档应注明原项目名称、链接、许可证和参考范围。
+- 优先核对影响提交的证据，包括核心功能是否由 MoonBit 实现、README 是否可用、示例能否运行、测试情况、`moon check` 和 `moon test` 的结果，以及第三方代码或测试数据的来源与许可证说明。
+- 按项目所处阶段给出验收准备建议，包括持续集成覆盖检查、构建和测试，至少提供一个可运行示例，测试覆盖核心路径，并做好发布到 mooncakes.io 的准备。
+- 对复制或生成的代码、测试夹具、示例文件、私有或商业代码、未披露的上游来源，以及再分发权限不清的材料，指出具体合规风险。
+- 八月黑客松允许 AI 辅助开发。检查相关成果的可解释性、可测试性、可维护性、来源、准确性、安全性及许可证合规情况。未经授权或来源不明的内容不得提交。
+- 发现个人敏感信息时，只说明风险和文件位置，避免复述敏感内容。
 
-### Review Checks
+### 最终验收
 
-- Judge MoonBit project configuration using files recognized by the current toolchain, such as `moon.mod` and `moon.pkg`, together with `moon check` / `moon test` results.
-- Inspect the package namespace in `moon.mod`, for example the `username` in `username/package`. The template default `username` should be replaced with the contestant's GitHub account name, otherwise publishing to mooncakes.io may fail.
-- Do not require the `repository` URL owner/path in `moon.mod` to match the package namespace. A package namespace such as `Milky2018/...` may validly point to a repository hosted under an organization such as `moonbit-community/...`.
-- For OSC2026 and the August Hackathon only, treat a current local branch with fewer than 5 meaningful contest-period commits as high risk. When commit count is low, suggest meaningful development commits; do not suggest empty commits, duplicate commits, or meaningless splitting. Current monthly hackathon registration allows a project with no commits. Apply implementation and delivery checks at acceptance.
-- When git history is available, distinguish OSC2026 work before and after 2026-04-29, or August Hackathon work before and after 2026-07-13. Older projects may participate, but review the development work added during the applicable contest period.
-- Check whether the local repository appears to have the remote submission links the contestant will need. OSC2026 needs GitHub and Gitlink information; the August Hackathon needs GitHub only. If a remote is missing, present it as a submission-material reminder.
-- When checking a remote repository, identify its default branch first, for example with `git remote show <remote>` or the hosting site's default-branch setting. Do not assume `main` or `master`, and call out cases where important work exists only on a non-default branch.
-- If an OSC2026 proposal is provided, check that it is concise, uses Markdown or PDF, includes the project's GitHub repository link, and covers the required project details. If an August Hackathon proposal is provided, check that it is approximately one page of Markdown and explains the existing foundation, planned work, expected goals, technical approach, functionality, tests, documentation, and any porting source and scope. If a proposal contains multiple repository links, distinguish the contestant's project from reference or upstream projects.
-- Check whether the project duplicates a mature MoonBit ecosystem project without clear new value. If it extends existing work, the README or proposal should explain the independent contribution.
-- For an August Hackathon review, check whether the same work was already submitted to and approved in OSC2026. The same contestant may enter with a genuinely different project; do not infer duplication from the contestant name or repository owner alone. Reusing the same repository or substantially the same project scope and core implementation is a blocking risk. If local evidence cannot establish this relationship, ask the contestant rather than making a definitive accusation.
-- Estimate MoonBit source scale when practical. Very small, template-only, or empty-shell repositories should be called out; the charter gives 4~10k effective MoonBit lines as a project-scale reference, not a strict local line-count verdict.
-- Use root-level `LICENSE*` files as the primary evidence for the project license.
-- For ports or projects based on another open source project, the README or a dedicated document should identify the original project name, link, license, and scope of reference.
-- Focus on evidence that affects submission risk: MoonBit as the main implementation language, README usability, runnable examples, tests, `moon check` / `moon test`, and source/license notes for third-party code or test data.
-- Include later-stage readiness suggestions when relevant: CI for check/build/test, at least one runnable example, tests for core paths, and readiness for publishing to mooncakes.io.
-- Call out compliance risks for copied code, generated code, fixtures, sample files, private/commercial code, undisclosed upstream sources, or materials whose redistribution rights are unclear.
-- For the August Hackathon, check AI-assisted content for explainability, testability, maintainability, provenance, accuracy, security, and license compliance. Using AI is allowed; submitting unauthorized or source-unknown content is not.
-- If personal sensitive information is found, mention only the risk and file location; do not repeat the sensitive content.
+最终验收比提交前自查更严格。以下任一硬性标准未满足时，应指出需要修复的问题，并说明按当前状态难以通过验收：
 
-### Acceptance Review Checks
+- 仓库必须是有效的 MoonBit 项目。
+- 项目必须通过标准检查命令 `moon check` 和 `moon test`。
+- 八月黑客松活动说明明确要求仓库配置持续集成。主赛中，如果本地检查、构建、测试和运行证据可靠，持续集成缺失或不完整应列为工程质量问题，不能仅凭这一项判定验收失败。
+- 项目须已发布到 mooncakes.io。根据 `moon.mod` 中的模块名称及可获得的 Mooncakes 查询结果核验。
+- 选题和实现须有足够价值，能支撑生产环境中的实际用途。仅供学习的练习、玩具演示、缺少实际价值的封装、作弊或无意义的代码堆砌，均应判定为不通过。代码行数没有硬性门槛，但规模、完成度或功能边界明显不足时应判定为不通过。
+- 实际交付应覆盖申报书中的主要承诺，已完成的部分必须真实有效。仓库和用户提供的材料都没有申报书时，请用户补充，再核对这一项。
+- 项目开源许可证明确，无明显许可冲突。
+- 仓库结构基本整洁，没有明显应忽略的构建产物、缓存或临时文件。
+- 提交历史和贡献关系应合理。主要贡献者、仓库所有者和项目申报人原则上应为同一人，有明确说明的情况除外。
+- 项目可通过 `moon run`、README 所述步骤或仓库提供的启动脚本正常运行。
+- 运行时没有严重的正确性或性能问题。
 
-When the user asks for final acceptance review, judge hard-blocking issues more strictly than pre-submission readiness. Treat the following as hard standards; if any standard is not satisfied, report that the project is unlikely to pass acceptance unless fixed:
+以下表现有助于通过验收，也有助于提高获奖竞争力：
 
-- The repository must be a valid MoonBit project.
-- The project must pass standard MoonBit CI commands: `moon check` and `moon test`.
-- For the August Hackathon, repository CI is an explicit acceptance requirement in the activity description. For OSC2026, treat missing or incomplete CI as an engineering-quality problem rather than the sole reason to fail acceptance when local check, build, test, and run evidence is reliable.
-- The project must already be published to mooncakes.io. Judge this using the `moon.mod` module name and any mooncakes query result available in context.
-- The topic and implementation must be meaningful enough to support production-grade use cases. Learning projects, toy demos, wrappers without real value, cheating, or meaningless code piles should fail. LOC is not a hard standard, but clearly insufficient scale, completeness, or functional boundaries should fail.
-- Completion must substantially cover the core promises in the proposal, and completed parts must be real and effective. If no proposal is available in the repository or provided context, ask the user to provide one and re-check this condition.
-- The open source license must be clear, with no obvious license conflict.
-- Repository structure must be basically clean, without obvious build artifacts, caches, or temporary files that should be ignored.
-- Commit history and contribution relationship must be basically reasonable. The main contributor, repository owner, and project applicant should be the same person unless there is a clear explanation.
-- The project must run normally, either through `moon run` or through the README / repository-provided startup script.
-- Runtime behavior must not show severe correctness or performance problems.
+- 有效 MoonBit 源码接近或超过 4,000 行。
+- 通过 `moon check --deny-warn`、`moon test --deny-warn` 和 `moon fmt --check`。运行 `moon info` 后核对生成的接口差异。
+- 文档、示例、README 和测试质量良好，工程成熟。
+- 运行效果、性能、易用性或生态价值有具体亮点。
+- 架构合理，注释和设计文档清晰。
+- 代码质量高，无明显潜在风险。
 
-Treat the following as positive signals that make acceptance easier and improve award competitiveness:
+### 自查报告
 
-- Effective MoonBit source scale is close to or above 4k LOC.
-- The project passes stricter checks: `moon check --deny-warn`, `moon test --deny-warn`, `moon fmt --check`, and `moon info` followed by review of any generated interface diff.
-- Documentation, examples, README, tests, and engineering maturity are strong.
-- Runtime behavior, performance, usability, or ecosystem value has clear highlights.
-- Architecture is sound, with clear comments and documentation.
-- Code quality is high and has no obvious latent risks.
-
-### Review Report
-
-Use these sections when appropriate:
+根据实际情况选用以下小节：
 
 - 总体判断
 - 提交前需要处理的问题
@@ -141,4 +136,4 @@ Use these sections when appropriate:
 - 已检查的证据
 - 可选环境建议
 
-Separate facts, inferences, and uncertain rule interpretations. Cite local commands or files for evidence-backed conclusions. Present items that cannot be verified locally as points to clarify, not final rulings.
+区分已核实的事实、根据证据作出的推断，以及仍有疑问的规则解释。有证据支持的结论应注明本地命令或文件。对本地无法核实的事项，列入「需要进一步确认的问题」。

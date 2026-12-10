@@ -23,7 +23,7 @@
 
 - **新生态项目。** 可原创，也可移植成熟库。先用一个真实例子判断选题，再准备正式材料。现行章程 §5.1 和十二月表单都要求申报书由选手本人撰写，限一页 Markdown，列出至少三个完整的预期使用场景，说明通用性和核心功能。移植项目还需交代原项目、链接和许可证。[现行章程](https://bxup9uklfcb.feishu.cn/wiki/Dx4Bwd6D1i3GfHkajQCcF7SznEd)、[十二月报名表](https://bxup9uklfcb.feishu.cn/share/base/form/shrcnWUMlgpbwHaXgzV7HmNhNhg)
 - **已有项目维护。** 章程 §4.2、§5.2 要求报名季度社区项目的选手是主要贡献者，允许多人贡献。十月起官网明确允许维护别人创建的项目。判断时应看本人承担的贡献、当期解决的问题，以及提交或 PR 能否证明这部分工作。曾参赛的项目有独立且可验证的新增成果时可以再次申报。[现行章程](https://bxup9uklfcb.feishu.cn/wiki/Dx4Bwd6D1i3GfHkajQCcF7SznEd)、[十月参赛须知](https://github.com/moonbitlang/Hackathon2026/blob/a879c208b261ca500f65707d42504d06572fa9b0/src/App.tsx#L123-L130)
-- **推荐奖励。** 新项目方向报名时填写推荐人的 GitHub ID，每位有效推荐奖励 50 元，每位推荐人最多五人。生效条件待主办方确认：章程 §6.3 写推荐双方均通过验收，月度官网写被推荐人报名成功并经审核确认。[章程 §6.3](https://bxup9uklfcb.feishu.cn/wiki/Dx4Bwd6D1i3GfHkajQCcF7SznEd) · [十二月官网推荐说明](https://github.com/moonbitlang/Hackathon2026/blob/9c6186132eaafc51035395f2e49b7ff2cbebe0b1/src/App.tsx#L180-L187)
+- **新项目推荐奖励。** 被推荐人报名时填写推荐人的 GitHub ID。只有推荐人和被推荐人都通过最终验收，推荐奖励才生效。每成功推荐一人，推荐人可获 50 元，最多奖励五人。[章程 §6.3](https://bxup9uklfcb.feishu.cn/wiki/Dx4Bwd6D1i3GfHkajQCcF7SznEd)
 
 ## 来源中的旧表述
 
