@@ -8,7 +8,18 @@
 
 ## 安装
 
-推荐使用 `skills` CLI 安装：
+### 在 MoonBit365 中安装（推荐）
+
+1. 打开 MoonBit365，点击「技能」，切换到「发现」。
+2. 搜索 `osc2026-guide`，点击「安装」。看到「已安装」后，就可以在对话里使用这份指南了。
+
+例如，在对话里输入：「使用 osc2026-guide 帮我看看这个黑客松选题是否值得做。」
+
+你也可以在网页上浏览 [Mooncakes 技能市场](https://skills.mooncakes.io/)。
+
+### 在其他 Agent 工具中安装
+
+使用 `skills` CLI 安装：
 
 ```bash
 npx skills@latest add Milky2018/osc2026-guide -g --skill osc2026-guide --agent universal
