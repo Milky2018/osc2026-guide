@@ -1,10 +1,12 @@
 # 2026 年九月至十二月 MoonBit 黑客松规则核对
 
-更新于 2026 年 12 月 10 日。报名与自查以本 skill 记录的执行规则为准。主办方已确认下列报名规则，官网章程和表单的更新可能稍晚。查阅往期安排时，请使用表中对应月份的存档。
+更新于 2026 年 12 月 11 日。报名与自查以本 skill 记录的执行规则为准。主办方已确认下列报名规则，官网章程和表单的更新可能稍晚。查阅往期安排时，请使用表中对应月份的存档。
 
 ## 十二月如何报名
 
 仅限个人报名，每人每月最多申报 3 个项目。九月至十二月各期的报名与项目验收均截至当月最后一天北京时间 23:59。
+
+**每位选手每月的初审激励和验收奖金，最多按 1 个项目发放。** 例如，十二月你申报的 3 个新项目都通过初审，合计可领取价值 300 元的 MoonBit365 Token。即使 3 个项目都通过最终验收，验收奖金合计也是 500 元现金。建议先集中精力做好一个项目，有余力再做其他项目。
 
 新项目可以在尚无代码提交时申报。领取价值 300 元的开发用 Token 时，请使用报名时填写的 GitHub 账号登录 MoonBit365。如果初审通过前已登录过，Token 会在初审通过后 24 小时内到账。如果初审通过时还没有登录过，Token 会在首次登录后 24 小时内到账。这样选手无需为了满足初审条件而先自费购买 Token。正式验收时再核对实际交付的代码、测试和示例。[十二月报名表](https://bxup9uklfcb.feishu.cn/share/base/form/shrcnWUMlgpbwHaXgzV7HmNhNhg) · [额度领取说明](https://github.com/moonbitlang/Hackathon2026/blob/9c6186132eaafc51035395f2e49b7ff2cbebe0b1/src/App.tsx#L764-L804)
 
@@ -36,4 +38,4 @@
 
 ## 来源中的旧表述
 
-截至核对日，官网链接的飞书章程 §3.2「参赛形式」仍写着「每位参赛者原则上提交一个参赛项目」，同节也仍有团队报名和新项目自动参评的旧说明。十二月表单的申报书字段仍提到 10 个有效提交。上面的现行规则已按主办方确认更新。[章程 §3.2](https://bxup9uklfcb.feishu.cn/wiki/Dx4Bwd6D1i3GfHkajQCcF7SznEd) · [十二月报名表](https://bxup9uklfcb.feishu.cn/share/base/form/shrcnWUMlgpbwHaXgzV7HmNhNhg)
+截至 2026 年 12 月 10 日核对时，官网链接的飞书章程 §3.2「参赛形式」仍写着「每位参赛者原则上提交一个参赛项目」，同节也仍有团队报名和新项目自动参评的旧说明。十二月表单的申报书字段仍提到 10 个有效提交。上面的现行规则已按主办方确认更新。[章程 §3.2](https://bxup9uklfcb.feishu.cn/wiki/Dx4Bwd6D1i3GfHkajQCcF7SznEd) · [十二月报名表](https://bxup9uklfcb.feishu.cn/share/base/form/shrcnWUMlgpbwHaXgzV7HmNhNhg)
